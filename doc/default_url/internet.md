@@ -60,17 +60,17 @@
 |cloud-tool/rclone | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |cloud-tool/s3cmd | - | - | - | - | - |
 |cloud-tool/s4cmd | - | - | - | - | - |
-|cloud-tool/terraform | ✅(220ms) | ✅(217ms) | ✅(205ms) | ✅(199ms) | ✅(229ms) |
-|common/7za | ✅(265ms) | ✅(202ms) | ✅(787ms) | ✅(237ms) | ✅(213ms) |
-|common/7zz | ✅(224ms) | ✅(352ms) | ✅(270ms) | ✅(301ms) | ✅(523ms) |
-|common/busybox | ✅(644ms) | ✅(195ms) | ✅(92ms) | ✅(80ms) | ✅(224ms) |
+|cloud-tool/terraform | ✅(208ms) | ✅(303ms) | ✅(261ms) | ✅(203ms) | ✅(161ms) |
+|common/7za | ✅(169ms) | ✅(285ms) | ✅(147ms) | ✅(159ms) | ✅(166ms) |
+|common/7zz | ✅(189ms) | ✅(245ms) | ✅(236ms) | ✅(156ms) | ✅(140ms) |
+|common/busybox | ✅(145ms) | ✅(225ms) | ✅(14ms) | ✅(18ms) | ✅(169ms) |
 |common/chsrc | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |common/dnote | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |common/jrnl | - | - | - | - | - |
 |common/ouch | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |common/reviewdog | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|common/zstd | ✅(383ms) | ✅(234ms) | ✅(237ms) | ✅(475ms) | ✅(672ms) |
-|container/bwrap | ✅(259ms) | ✅(244ms) | ✅(79ms) | ✅(85ms) | ✅(92ms) |
+|common/zstd | ✅(193ms) | ✅(425ms) | ✅(136ms) | ✅(180ms) | ✅(162ms) |
+|container/bwrap | ✅(149ms) | ✅(137ms) | ✅(15ms) | ✅(15ms) | ✅(20ms) |
 |container/copacetic | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |container/cosign | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |container/ctop | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -147,7 +147,7 @@
 |db-pg/pgcli | - | - | - | - | - |
 |db-sqlite/litecli | - | - | - | - | - |
 |db-sqlite/sqlean | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|db-sqlite/sqlite3 | ✅(220ms) | ✅(217ms) | ✅(192ms) | ✅(202ms) | ✅(202ms) |
+|db-sqlite/sqlite3 | ✅(188ms) | ✅(154ms) | ✅(270ms) | ✅(157ms) | ✅(154ms) |
 |db-sqlite/ws4sqlite | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |editor/docsify-cli | - | - | - | - | - |
 |editor/helix | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -162,7 +162,7 @@
 |email/wecom-cli | - | - | - | - | - |
 |entertainment/anidbcli | - | - | - | - | - |
 |entertainment/genact | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|entertainment/shtris | ✅(228ms) | ✅(85ms) | ✅(80ms) | ✅(111ms) | ✅(92ms) |
+|entertainment/shtris | ✅(142ms) | ✅(24ms) | ✅(15ms) | ✅(14ms) | ✅(15ms) |
 |file-disk/diskusage | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-disk/dua | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-disk/duf | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -170,9 +170,9 @@
 |file-disk/gdu | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-disk/godu | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-disk/ncdu | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|file-disk/smartctl | ✅(240ms) | ✅(84ms) | ✅(237ms) | ✅(209ms) | ✅(187ms) |
+|file-disk/smartctl | ✅(243ms) | ✅(23ms) | ✅(153ms) | ✅(145ms) | ✅(189ms) |
 |file-manager/broot | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|file-manager/exa | ✅(245ms) | ✅(238ms) | ✅(208ms) | ✅(190ms) | ✅(221ms) |
+|file-manager/exa | ✅(173ms) | ✅(144ms) | ✅(142ms) | ✅(141ms) | ✅(169ms) |
 |file-manager/eza | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-manager/g | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |file-manager/lf | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -207,22 +207,22 @@
 |journey/td-cli | - | - | - | - | - |
 |lang/arturo | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/d2 | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|lang/go | ✅(143ms) | ✅(128ms) | ✅(124ms) | ✅(129ms) | ✅(101ms) |
+|lang/go | ✅(103ms) | ✅(90ms) | ✅(84ms) | ✅(82ms) | ✅(85ms) |
 |lang/gop | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/groovy | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/java | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/julia | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/kotlin | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/lua | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|lang/mawk | ✅(235ms) | ✅(103ms) | ✅(234ms) | ✅(220ms) | ✅(178ms) |
-|lang/python | ✅(226ms) | ✅(121ms) | ✅(125ms) | ✅(84ms) | ✅(110ms) |
+|lang/mawk | ✅(156ms) | ✅(18ms) | ✅(144ms) | ✅(149ms) | ✅(188ms) |
+|lang/python | ✅(106ms) | ✅(121ms) | ✅(194ms) | ✅(166ms) | ✅(196ms) |
 |lang/scala | ❌(301)| ❌(301)| ❌(301)| ❌(301)| ❌(301)|
 |lang/tinygo | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/xgo | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang/zig | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang-js-ts/bun | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |lang-js-ts/concurrently | - | - | - | - | - |
-|lang-js-ts/deno | ✅(155ms) | ✅(125ms) | ✅(148ms) | ✅(149ms) | ✅(134ms) |
+|lang-js-ts/deno | ✅(177ms) | ✅(147ms) | ✅(149ms) | ✅(112ms) | ✅(119ms) |
 |lang-js-ts/eslint | - | - | - | - | - |
 |lang-js-ts/hint | - | - | - | - | - |
 |lang-js-ts/node | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -243,14 +243,14 @@
 |lang-python/invoke | - | - | - | - | - |
 |lang-python/isort | - | - | - | - | - |
 |lang-python/marimo | - | - | - | - | - |
-|lang-python/miniconda | ✅(109ms) | ✅(116ms) | ✅(105ms) | ✅(62ms) | ✅(103ms) |
+|lang-python/miniconda | ✅(102ms) | ✅(104ms) | ✅(32ms) | ✅(38ms) | ✅(33ms) |
 |lang-python/monkeytype | - | - | - | - | - |
 |lang-python/norwegianblue | - | - | - | - | - |
 |lang-python/pipx | - | - | - | - | - |
 |lang-python/prospector | - | - | - | - | - |
 |lang-python/pygments | - | - | - | - | - |
 |lang-python/pylint | - | - | - | - | - |
-|lang-python/pypy | ✅(693ms) | ✅(1301ms) | ✅(978ms) | ✅(610ms) | ✅(987ms) |
+|lang-python/pypy | ✅(34ms) | ✅(1272ms) | ✅(1747ms) | ✅(1039ms) | ✅(1058ms) |
 |lang-python/pyre-check | - | - | - | - | - |
 |lang-python/pytype | - | - | - | - | - |
 |lang-python/rebound-cli | - | - | - | - | - |
@@ -317,7 +317,7 @@
 |multimedia/gallery-dl | - | - | - | - | - |
 |multimedia/gifski | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |multimedia/icloudpd | - | - | - | - | - |
-|multimedia/magick | ✅(214ms) | ✅(229ms) | ✅(201ms) | ✅(207ms) | ✅(90ms) |
+|multimedia/magick | ✅(214ms) | ✅(179ms) | ✅(154ms) | ✅(139ms) | ✅(14ms) |
 |multimedia/mermaid-cli | - | - | - | - | - |
 |multimedia/nasa-cli | - | - | - | - | - |
 |multimedia/ocrmypdf | - | - | - | - | - |
@@ -335,8 +335,8 @@
 |natural-language/franc-cli | - | - | - | - | - |
 |natural-language/jieba | - | - | - | - | - |
 |natural-language/pypinyin | - | - | - | - | - |
-|network/aria2 | ✅(228ms) | ✅(211ms) | ✅(210ms) | ✅(82ms) | ✅(226ms) |
-|network/bandwhich | ✅(213ms) | ✅(199ms) | ✅(224ms) | ✅(208ms) | ✅(78ms) |
+|network/aria2 | ✅(164ms) | ✅(225ms) | ✅(194ms) | ✅(14ms) | ✅(130ms) |
+|network/bandwhich | ✅(267ms) | ✅(156ms) | ✅(146ms) | ✅(144ms) | ✅(13ms) |
 |network/benthos | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/bore | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/brook | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -361,7 +361,7 @@
 |network/miniserve | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/mitmproxy | - | - | - | - | - |
 |network/mkcert | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|network/mosquitto | ✅(205ms) | ✅(204ms) | ✅(231ms) | ✅(278ms) | ✅(221ms) |
+|network/mosquitto | ✅(157ms) | ✅(161ms) | ✅(139ms) | ✅(226ms) | ✅(197ms) |
 |network/nali | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/nexttrace | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/nico | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -370,13 +370,13 @@
 |network/serviceman | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/shadowsocks-rust | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/shodan | - | - | - | - | - |
-|network/socat | ✅(245ms) | ✅(282ms) | ✅(199ms) | ✅(217ms) | ✅(76ms) |
+|network/socat | ✅(153ms) | ✅(138ms) | ✅(250ms) | ✅(148ms) | ✅(15ms) |
 |network/speedtest-cli | - | - | - | - | - |
 |network/t-get | - | - | - | - | - |
 |network/tcping | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/termshark | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/tproxy | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|network/traceroute | ✅(232ms) | ✅(93ms) | ✅(83ms) | ✅(76ms) | ✅(93ms) |
+|network/traceroute | ✅(146ms) | ✅(15ms) | ✅(13ms) | ✅(15ms) | ✅(15ms) |
 |network/trippy | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/tun2brook | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |network/tunasync | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -413,7 +413,7 @@
 |osman/zenith | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |other/bash-preexec | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |other/bcat | - | - | - | - | - |
-|other/carapace-bin | ✅(202ms) | ✅(183ms) | ✅(211ms) | ✅(222ms) | ✅(200ms) |
+|other/carapace-bin | ✅(181ms) | ✅(149ms) | ✅(162ms) | ✅(136ms) | ✅(145ms) |
 |other/cfn-lint | - | - | - | - | - |
 |other/coala | - | - | - | - | - |
 |other/concat-md | - | - | - | - | - |
@@ -426,7 +426,7 @@
 |other/mapscii | - | - | - | - | - |
 |other/nb.sh | - | - | - | - | - |
 |other/qrcp | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|other/qrencode | ✅(202ms) | ✅(193ms) | ✅(226ms) | ✅(211ms) | ✅(205ms) |
+|other/qrencode | ✅(187ms) | ✅(157ms) | ✅(151ms) | ✅(170ms) | ✅(201ms) |
 |other/revive | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |other/shelljs | - | - | - | - | - |
 |other/shx | - | - | - | - | - |
@@ -438,7 +438,7 @@
 |other/ulp | - | - | - | - | - |
 |other/wait-on | - | - | - | - | - |
 |other/watchexec | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|other/zsh-plugin | ✅(264ms) | ✅(80ms) | ✅(84ms) | ✅(90ms) | ✅(81ms) |
+|other/zsh-plugin | ✅(166ms) | ✅(19ms) | ✅(16ms) | ✅(15ms) | ✅(23ms) |
 |package-manager/luarocks | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |package-manager/pnpm | - | - | - | - | - |
 |programming/scc | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -469,35 +469,35 @@
 |scm-git-tool/lefthook | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |scm-git-tool/onefetch | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |scm-git-tool/pre-commit | - | - | - | - | - |
-|scm-git-tool/tig | ✅(203ms) | ✅(191ms) | ✅(227ms) | ✅(201ms) | ✅(91ms) |
+|scm-git-tool/tig | ✅(143ms) | ✅(144ms) | ✅(151ms) | ✅(138ms) | ✅(19ms) |
 |sdkman/activemq | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/ant | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/ballerina | ❌(403)| ❌(403)| ❌(403)| ❌(403)| ❌(403)|
 |sdkman/bpipe | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/btrace | ✅(229ms) | ✅(92ms) | ✅(84ms) | ✅(89ms) | ✅(88ms) |
+|sdkman/btrace | ✅(147ms) | ✅(15ms) | ✅(16ms) | ✅(21ms) | ✅(28ms) |
 |sdkman/concurnas | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/connor | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/coursier | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/cxf | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/doctoolchain | ✅(197ms) | ✅(89ms) | ✅(77ms) | ✅(74ms) | ✅(83ms) |
+|sdkman/doctoolchain | ✅(204ms) | ✅(30ms) | ✅(15ms) | ✅(21ms) | ✅(20ms) |
 |sdkman/flink | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/gaiden | ✅(195ms) | ✅(87ms) | ✅(86ms) | ✅(89ms) | ✅(88ms) |
+|sdkman/gaiden | ✅(162ms) | ✅(14ms) | ✅(13ms) | ✅(21ms) | ✅(15ms) |
 |sdkman/gradle | ❌(301)| ❌(301)| ❌(301)| ❌(301)| ❌(301)|
 |sdkman/grails | ❌(301)| ❌(301)| ❌(301)| ❌(301)| ❌(301)|
 |sdkman/groovyserv | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/hadoop | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/infrastructor | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/jbake | ✅(200ms) | ✅(78ms) | ✅(82ms) | ✅(78ms) | ✅(81ms) |
+|sdkman/jbake | ✅(136ms) | ✅(22ms) | ✅(14ms) | ✅(17ms) | ✅(14ms) |
 |sdkman/jmeter | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/karaf | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/ki | ✅(201ms) | ✅(89ms) | ✅(81ms) | ✅(82ms) | ✅(96ms) |
-|sdkman/kobweb | ✅(200ms) | ✅(83ms) | ✅(79ms) | ✅(82ms) | ✅(82ms) |
-|sdkman/kscript | ✅(201ms) | ✅(88ms) | ✅(91ms) | ✅(79ms) | ✅(84ms) |
+|sdkman/ki | ✅(166ms) | ✅(22ms) | ✅(26ms) | ✅(14ms) | ✅(17ms) |
+|sdkman/kobweb | ✅(195ms) | ✅(15ms) | ✅(17ms) | ✅(22ms) | ✅(16ms) |
+|sdkman/kscript | ✅(158ms) | ✅(14ms) | ✅(14ms) | ✅(15ms) | ✅(22ms) |
 |sdkman/ktx | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/layrry | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/maven | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/mcs | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/micronaut | ✅(197ms) | ✅(85ms) | ✅(195ms) | ✅(87ms) | ✅(220ms) |
+|sdkman/micronaut | ✅(169ms) | ✅(23ms) | ✅(168ms) | ✅(23ms) | ✅(155ms) |
 |sdkman/mulefd | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/mvnd | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/mybatis_migrations | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -510,11 +510,11 @@
 |sdkman/skeletal | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/spark | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |sdkman/toolkit | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|sdkman/visualvm | ✅(190ms) | ✅(82ms) | ✅(92ms) | ✅(78ms) | ✅(88ms) |
+|sdkman/visualvm | ✅(149ms) | ✅(16ms) | ✅(14ms) | ✅(14ms) | ✅(15ms) |
 |security/age | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/cfssl | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/dnstwist | - | - | - | - | - |
-|security/easyrsa | ✅(222ms) | ✅(197ms) | ✅(202ms) | ✅(208ms) | ✅(87ms) |
+|security/easyrsa | ✅(169ms) | ✅(154ms) | ✅(260ms) | ✅(159ms) | ✅(14ms) |
 |security/ezcheck | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/gopass | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/gosop | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -524,10 +524,10 @@
 |security/lego | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/lynis | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/mc | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|security/ncat | ✅(216ms) | ✅(85ms) | ✅(232ms) | ✅(215ms) | ❌(404)|
-|security/nmap | ✅(235ms) | ✅(225ms) | ✅(232ms) | ✅(236ms) | ✅(82ms) |
-|security/nping | ✅(213ms) | ✅(209ms) | ✅(198ms) | ✅(214ms) | ✅(81ms) |
-|security/openssl | ✅(216ms) | ✅(203ms) | ✅(210ms) | ✅(208ms) | ✅(190ms) |
+|security/ncat | ✅(179ms) | ✅(15ms) | ✅(160ms) | ✅(167ms) | ❌(404)|
+|security/nmap | ✅(149ms) | ✅(199ms) | ✅(175ms) | ✅(331ms) | ✅(14ms) |
+|security/nping | ✅(176ms) | ✅(158ms) | ✅(169ms) | ✅(142ms) | ✅(14ms) |
+|security/openssl | ✅(185ms) | ✅(177ms) | ✅(154ms) | ✅(174ms) | ✅(187ms) |
 |security/osv-scanner | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/pip-audit | - | - | - | - | - |
 |security/rustscan | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -535,7 +535,7 @@
 |security/scorecard | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/skate | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/snyk | - | - | - | - | - |
-|security/sodium | ✅(227ms) | ✅(212ms) | ✅(219ms) | ✅(239ms) | ✅(251ms) |
+|security/sodium | ✅(258ms) | ✅(123ms) | ✅(252ms) | ✅(140ms) | ✅(154ms) |
 |security/stegcloak | - | - | - | - | - |
 |security/tfsec | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |security/trivy | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
@@ -548,7 +548,7 @@
 |shell/shellcheck | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |shell/shfmt | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |shell/xonsh | - | - | - | - | - |
-|shell/zsh | ✅(223ms) | ✅(209ms) | ✅(194ms) | ✅(264ms) | ✅(225ms) |
+|shell/zsh | ✅(170ms) | ✅(146ms) | ✅(172ms) | ✅(143ms) | ✅(182ms) |
 |shell/zx | - | - | - | - | - |
 |ssh/assh | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |ssh/ssh-audit | - | - | - | - | - |
@@ -558,7 +558,7 @@
 |terminal/kanban-python | - | - | - | - | - |
 |terminal/oh-my-posh | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |terminal/starship | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
-|terminal/tmux | ✅(209ms) | ✅(195ms) | ✅(194ms) | ✅(223ms) | ✅(184ms) |
+|terminal/tmux | ✅(147ms) | ✅(166ms) | ✅(145ms) | ✅(155ms) | ✅(150ms) |
 |terminal/tmuxp | - | - | - | - | - |
 |terminal/zellij | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
 |test/ffuf | ❌(404)| ❌(404)| ❌(404)| ❌(404)| ❌(404)|
